@@ -39,10 +39,10 @@ const initialAgencies = [
 ];
 
 const initialInternalUsers = [
-  { id: "u1", name: "Sarah Ahmed", email: "sarah@itpl.com", role: "Employer / Recruiter", status: "Active" },
-  { id: "u2", name: "Raj Patel", email: "raj@itpl.com", role: "Employer / Recruiter", status: "Active" },
-  { id: "u3", name: "Admin SysAuth", email: "admin@itpl.com", role: "System Admin", status: "Active" },
-  { id: "u4", name: "Ahmed Al-Fayed", email: "ahmed@itpl.com", role: "HR Manager", status: "Active" }
+  { id: "u1", name: "Sarah Ahmed", email: "sarah@itl.com", role: "Employer / Recruiter", status: "Active" },
+  { id: "u2", name: "Raj Patel", email: "raj@itl.com", role: "Employer / Recruiter", status: "Active" },
+  { id: "u3", name: "Admin SysAuth", email: "admin@itl.com", role: "System Admin", status: "Active" },
+  { id: "u4", name: "Ahmed Al-Fayed", email: "ahmed@itl.com", role: "HR Manager", status: "Active" }
 ];
 
 // --- TRANSLATIONS (EN / AR) ---
@@ -228,7 +228,7 @@ function LoginScreen({ setRole, isRtl, lang, setLang }) {
               <Shield className="w-10 h-10 text-[#00A5A5]" />
             </div>
             <h1 className="text-5xl md:text-6xl font-black tracking-tight text-white drop-shadow-md">
-              ITPL
+              ITL
             </h1>
           </div>
           <h2 className="text-2xl md:text-3xl font-bold mb-4 max-w-3xl text-white leading-tight drop-shadow-sm animate-slide-up" style={{ animationDelay: '0.1s' }}>
@@ -273,7 +273,7 @@ function LoginScreen({ setRole, isRtl, lang, setLang }) {
                   <label className="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">{isRtl ? 'اسم المستخدم' : 'Username / Email'}</label>
                   <div className="relative">
                     <User className="absolute top-1/2 -translate-y-1/2 w-5 h-5 text-slate-400 left-4 rtl:right-4 rtl:left-auto" />
-                    <input type="text" required placeholder={isRtl ? 'أدخل اسم المستخدم' : 'e.g. admin@itpl.com'} className="w-full pl-11 pr-4 rtl:pr-11 rtl:pl-4 py-3 bg-white border border-slate-300 rounded-xl text-sm focus:border-[#0B3D91] focus:ring-2 focus:ring-[#0B3D91]/20 outline-none transition font-medium text-slate-700 shadow-sm" />
+                    <input type="text" required placeholder={isRtl ? 'أدخل اسم المستخدم' : 'e.g. admin@itl.com'} className="w-full pl-11 pr-4 rtl:pr-11 rtl:pl-4 py-3 bg-white border border-slate-300 rounded-xl text-sm focus:border-[#0B3D91] focus:ring-2 focus:ring-[#0B3D91]/20 outline-none transition font-medium text-slate-700 shadow-sm" />
                   </div>
                 </div>
                 
@@ -309,7 +309,7 @@ function LoginScreen({ setRole, isRtl, lang, setLang }) {
 
       {/* Subtle Footer over Dark Background */}
       <div className="relative z-10 w-full text-center pb-6 text-xs text-white/50 font-medium">
-        &copy; {new Date().getFullYear()} ITPL Contracting Co. All rights reserved.
+        &copy; {new Date().getFullYear()} ITL Contracting Co. All rights reserved.
       </div>
     </div>
   );
@@ -526,7 +526,7 @@ function Dashboard({ role, setRole, lang, setLang, isRtl, showToast }) {
       <div className="w-64 bg-[#0B3D91] text-white flex flex-col flex-shrink-0 z-20">
         <div className="p-6 flex items-center space-x-3 rtl:space-x-reverse">
           <Shield className="w-8 h-8 text-[#00A5A5]" />
-          <h2 className="text-2xl font-bold tracking-tight">ITPL</h2>
+          <h2 className="text-2xl font-bold tracking-tight">ITL</h2>
         </div>
         
         <div className="px-6 py-2 mb-4">
@@ -2493,7 +2493,7 @@ function Dashboard({ role, setRole, lang, setLang, isRtl, showToast }) {
               
               <div>
                 <label className="block text-xs font-bold text-slate-500 mb-1">{isRtl ? 'البريد الإلكتروني للعمل' : 'Work Email Address'} *</label>
-                <input name="email" type="email" required placeholder="name@itpl.com" className="w-full bg-white rounded-lg px-3 py-2 text-sm border border-slate-300 focus:border-[#0B3D91] outline-none transition" />
+                <input name="email" type="email" required placeholder="name@itl.com" className="w-full bg-white rounded-lg px-3 py-2 text-sm border border-slate-300 focus:border-[#0B3D91] outline-none transition" />
               </div>
               
               <div>
@@ -2671,7 +2671,7 @@ function Dashboard({ role, setRole, lang, setLang, isRtl, showToast }) {
                   <div className="absolute top-0 left-0 w-full h-3 bg-[#0B3D91]"></div>
 
                   <div className="border-b-2 border-slate-900/10 pb-8 mb-10 mt-4">
-                    <h1 className="text-6xl sm:text-7xl font-black text-slate-900 brutalist-title mb-1">ITPL</h1>
+                    <h1 className="text-6xl sm:text-7xl font-black text-slate-900 brutalist-title mb-1">ITL</h1>
                     <h1 className="text-4xl sm:text-5xl font-black text-[#0B3D91] brutalist-title mb-6">CONTRACTING</h1>
                     <p className="text-slate-600 uppercase tracking-[0.25em] text-xs font-bold brutalist-title">Riyadh, Kingdom of Saudi Arabia</p>
                   </div>
@@ -2691,7 +2691,7 @@ function Dashboard({ role, setRole, lang, setLang, isRtl, showToast }) {
                   <p className="text-4xl mb-6 font-black brutalist-title text-slate-900 uppercase">OFFER OF EMPLOYMENT</p>
 
                   <p className="mb-6 text-lg font-bold text-slate-900">Dear {selectedCandidate.name.split(' ')[0]},</p>
-                  <p className="mb-10 text-slate-700 font-medium text-base leading-relaxed">We are pleased to offer you the position of <strong className="text-white font-black bg-[#0B3D91] px-2 py-0.5 uppercase tracking-wide">{selectedCandidate.role}</strong> with ITPL Contracting. This offer is contingent upon the successful completion of your GAMCA medical evaluation and visa stamping processes required by the Kingdom of Saudi Arabia.</p>
+                  <p className="mb-10 text-slate-700 font-medium text-base leading-relaxed">We are pleased to offer you the position of <strong className="text-white font-black bg-[#0B3D91] px-2 py-0.5 uppercase tracking-wide">{selectedCandidate.role}</strong> with ITL Contracting. This offer is contingent upon the successful completion of your GAMCA medical evaluation and visa stamping processes required by the Kingdom of Saudi Arabia.</p>
                   
                   <table className="w-full mb-16 border-collapse text-sm">
                     <tbody>
@@ -2720,8 +2720,8 @@ function Dashboard({ role, setRole, lang, setLang, isRtl, showToast }) {
 
                   <div className="flex justify-between items-end mt-8">
                     <div>
-                      <div className="text-4xl text-[#0B3D91] signature-font mb-2 transform -rotate-2">ITPL Contracting</div>
-                      <p className="text-slate-500 text-[10px] uppercase tracking-[0.2em] font-bold brutalist-title">HR Director, ITPL</p>
+                      <div className="text-4xl text-[#0B3D91] signature-font mb-2 transform -rotate-2">ITL Contracting</div>
+                      <p className="text-slate-500 text-[10px] uppercase tracking-[0.2em] font-bold brutalist-title">HR Director, ITL</p>
                     </div>
                     <p className="text-slate-600 text-xs max-w-[200px] text-right font-medium leading-relaxed">This is an electronically generated document.</p>
                   </div>
